@@ -1,0 +1,51 @@
+/* =================================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =================================
+   GLOBAL DESIGN VARIABLES
+================================= */
+
+:root {
+  --primary-green: #16834a;
+  --deep-green: #123d27;
+  --light-green: #ddf2e3;
+
+  --white: #ffffff;
+  --soft-background: #f8fbf8;
+
+  --main-text: #17251c;
+  --secondary-text: #87928a;
+
+  --font-primary: "Manrope", sans-serif;
+}
+
+/* =================================
+   GLOBAL BODY STYLES
+================================= */
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--white);
+  color: var(--main-text);
+  line-height: 1.6;
+}
+
+/* =================================
+   ROOT ELEMENT
+================================= */
+
+#root {
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}

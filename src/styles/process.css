@@ -1,0 +1,178 @@
+/* =================================
+   PROCESS SECTION
+================================= */
+
+.process {
+  padding: 110px 24px;
+  background-color: var(--soft-background);
+}
+
+.process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.process-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.process-label {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--primary-green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.process-heading h2 {
+  margin-bottom: 18px;
+  color: var(--deep-green);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+}
+
+.process-heading h2 span {
+  color: var(--primary-green);
+}
+
+.process-heading p {
+  max-width: 560px;
+  color: var(--secondary-text);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =================================
+   PROCESS GRID
+================================= */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =================================
+   PROCESS CARD
+================================= */
+
+.process-card {
+  position: relative;
+  padding: 30px 24px;
+  background-color: var(--white);
+  border: 1px solid #e9f0e9;
+  border-radius: 16px;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px rgba(18, 61, 39, 0.07);
+}
+
+/* Step number */
+
+.process-number {
+  position: absolute;
+  top: 25px;
+  right: 24px;
+  color: #b7c7bb;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Icon container */
+
+.process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 52px;
+  height: 52px;
+  margin-bottom: 25px;
+
+  color: var(--primary-green);
+  background-color: var(--light-green);
+  border-radius: 13px;
+
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* Card heading */
+
+.process-card h3 {
+  margin-bottom: 12px;
+  color: var(--deep-green);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* Card description */
+
+.process-card p {
+  color: var(--secondary-text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .process {
+    padding: 80px 20px;
+  }
+
+  .process-heading {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .process {
+    padding: 65px 18px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .process-card {
+    padding: 26px 22px;
+  }
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .process-card {
+    transition: none;
+  }
+
+  .process-card:hover {
+    transform: none;
+  }
+}

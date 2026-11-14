@@ -1,0 +1,115 @@
+/* =================================
+   FLOATING WHATSAPP WIDGET
+================================= */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 1100;
+
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  overflow: hidden;
+  border-radius: 50px;
+
+  color: var(--white);
+  background-color: #25d366;
+
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.25);
+
+  transition:
+    width 0.4s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  background-color: #1ebe5d;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
+  transform: translateY(-3px);
+}
+
+.floating-whatsapp svg {
+  flex-shrink: 0;
+}
+
+/* EXPANDED STATE */
+
+.floating-whatsapp.expanded {
+  width: 190px;
+  padding: 0 18px;
+}
+
+/* LABEL */
+
+.whatsapp-label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  opacity: 0;
+  transition:
+    max-width 0.4s ease,
+    opacity 0.3s ease;
+}
+
+.floating-whatsapp.expanded .whatsapp-label {
+  max-width: 140px;
+  opacity: 1;
+}
+
+/* ACCESSIBILITY */
+
+.floating-whatsapp:focus-visible {
+  outline: 3px solid var(--deep-green);
+  outline-offset: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+  .floating-whatsapp {
+    right: 16px;
+    bottom: 18px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .floating-whatsapp.expanded {
+    width: 175px;
+  }
+
+  .floating-whatsapp svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .whatsapp-label {
+    font-size: 12px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp,
+  .whatsapp-label {
+    transition: none;
+  }
+
+  .floating-whatsapp:hover {
+    transform: none;
+  }
+}
