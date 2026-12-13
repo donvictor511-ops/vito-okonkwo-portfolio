@@ -139,6 +139,27 @@
   font-weight: 700;
 }
 
+/* Dark mode */
+
+:root[data-theme="dark"] .service-card {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .service-card:hover {
+  border-color: #477b59;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+}
+
+:root[data-theme="dark"] .service-number {
+  color: #82968a;
+}
+
+:root[data-theme="dark"] .service-tags {
+  color: #9be0b3;
+  background-color: #203c2b;
+}
+
 /* =================================
    RESPONSIVE DESIGN
 ================================= */
