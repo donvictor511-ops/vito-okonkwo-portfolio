@@ -36,13 +36,16 @@
 
 .about-content {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  grid-template-columns: 1fr;
   align-items: start;
 }
 
+.about-text {
+  max-width: 760px;
+}
+
 .about-text h3 {
-  max-width: 500px;
+  max-width: 700px;
   color: var(--deep-green);
   font-size: 25px;
   line-height: 1.5;
@@ -50,7 +53,7 @@
 }
 
 .about-text p {
-  max-width: 500px;
+  max-width: 700px;
   color: var(--secondary-text);
   font-size: 15px;
   line-height: 1.9;
@@ -71,45 +74,6 @@
 
 .about-link:hover {
   gap: 16px;
-}
-
-.about-highlights {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
-.about-highlight {
-  padding: 25px;
-  background-color: var(--white);
-  border: 1px solid #edf1ed;
-  border-radius: 14px;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.about-highlight:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 35px rgba(18, 61, 39, 0.07);
-}
-
-.about-highlight span {
-  color: var(--primary-green);
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.about-highlight h4 {
-  margin: 15px 0 8px;
-  color: var(--deep-green);
-  font-size: 17px;
-}
-
-.about-highlight p {
-  color: var(--secondary-text);
-  font-size: 13px;
-  line-height: 1.7;
 }
 
 .testimonial-slider {
@@ -299,14 +263,6 @@
 }
 
 @media (max-width: 480px) {
-  .about-highlights {
-    grid-template-columns: 1fr;
-  }
-
-  .about-highlight {
-    padding: 22px;
-  }
-
   .testimonial-slider {
     padding: 24px 18px;
   }
@@ -322,7 +278,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .about-link,
-  .about-highlight,
   .testimonial-content,
   .testimonial-controls button {
     transition: none;

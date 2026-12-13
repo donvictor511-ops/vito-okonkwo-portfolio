@@ -34,8 +34,8 @@ function About() {
           <span className="about-label">GET TO KNOW ME</span>
 
           <h2>
-            Building ideas into
-            <span> digital solutions.</span>
+            A little
+            <span> about me.</span>
           </h2>
         </div>
 
@@ -43,8 +43,8 @@ function About() {
         <div className="about-content">
           <div className="about-text">
             <h3>
-              I build modern software experiences that solve real-world
-              problems.
+              I’m Vito, a software developer who enjoys making technology
+              useful, clear, and easy to work with.
             </h3>
 
             <p>
@@ -63,44 +63,6 @@ function About() {
             </a>
           </div>
 
-          {/* Areas of expertise */}
-          <div className="about-highlights">
-            <div className="about-highlight">
-              <span>01</span>
-              <h4>Frontend Development</h4>
-              <p>
-                Building responsive and interactive interfaces with modern
-                frontend technologies.
-              </p>
-            </div>
-
-            <div className="about-highlight">
-              <span>02</span>
-              <h4>Backend Development</h4>
-              <p>
-                Developing application logic, server-side functionality and
-                secure systems.
-              </p>
-            </div>
-
-            <div className="about-highlight">
-              <span>03</span>
-              <h4>Full-Stack Development</h4>
-              <p>
-                Connecting frontend and backend systems to build complete
-                applications.
-              </p>
-            </div>
-
-            <div className="about-highlight">
-              <span>04</span>
-              <h4>API & Database Integration</h4>
-              <p>
-                Working with APIs and databases to manage application data and
-                communication.
-              </p>
-            </div>
-          </div>
         </div>
 
         <section
