@@ -10,7 +10,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 1,
     name: "Amaka Eze",
-    role: "Developer, BrightCart Store",
+    role: "Owner, BrightCart Store",
     rating: 5,
     text: "Vito built our online store faster than we expected. Checkout works smoothly and he explained every step in simple terms.",
   },
