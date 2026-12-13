@@ -13,17 +13,32 @@
 ================================= */
 
 :root {
+  color-scheme: light;
   --primary-green: #16834a;
   --deep-green: #123d27;
   --light-green: #ddf2e3;
 
   --white: #ffffff;
+  --surface: #ffffff;
   --soft-background: #f8fbf8;
 
   --main-text: #17251c;
   --secondary-text: #87928a;
+  --border-color: #e7eee8;
 
   --font-primary: "Manrope", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary-green: #55c783;
+  --deep-green: #e3f1e7;
+  --light-green: #1e392a;
+  --surface: #17211b;
+  --soft-background: #111914;
+  --main-text: #e4ece6;
+  --secondary-text: #a8b5ac;
+  --border-color: #2b3930;
 }
 
 /* =================================
@@ -32,9 +47,76 @@
 
 body {
   font-family: var(--font-primary);
-  background-color: var(--white);
+  background-color: var(--surface);
   color: var(--main-text);
   line-height: 1.6;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .navbar-menu,
+:root[data-theme="dark"] .about-highlight,
+:root[data-theme="dark"] .testimonial-slider,
+:root[data-theme="dark"] .testimonial-controls button,
+:root[data-theme="dark"] .service-card,
+:root[data-theme="dark"] .process-card,
+:root[data-theme="dark"] .contact-email,
+:root[data-theme="dark"] .contact-side,
+:root[data-theme="dark"] .project-card {
+  background-color: var(--surface);
+}
+
+:root[data-theme="dark"] .hero {
+  background: radial-gradient(circle at 85% 20%, rgba(37, 92, 58, 0.25), transparent 35%), var(--surface);
+}
+
+:root[data-theme="dark"] .hero-secondary-button,
+:root[data-theme="dark"] .project-card,
+:root[data-theme="dark"] .project-actions,
+:root[data-theme="dark"] .contact-info-card,
+:root[data-theme="dark"] .testimonial-slider {
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .project-card,
+:root[data-theme="dark"] .project-preview,
+:root[data-theme="dark"] .contact-side {
+  background-color: #202b24;
+}
+
+:root[data-theme="dark"] .creative-gallery,
+:root[data-theme="dark"] .hero-image-wrapper {
+  background: radial-gradient(circle at 70% 30%, #254633, transparent 60%), #18231c;
+}
+
+:root[data-theme="dark"] .hero-image-caption {
+  background: rgba(23, 33, 27, 0.9);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .navbar-menu,
+:root[data-theme="dark"] .about-highlight,
+:root[data-theme="dark"] .testimonial-slider,
+:root[data-theme="dark"] .service-card,
+:root[data-theme="dark"] .process-card,
+:root[data-theme="dark"] .contact-email,
+:root[data-theme="dark"] .contact-side {
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .service-icon,
+:root[data-theme="dark"] .process-number,
+:root[data-theme="dark"] .testimonial-avatar {
+  background-color: #254633;
+}
+
+:root[data-theme="dark"] .footer {
+  background-color: #0b120e;
+}
+
+:root[data-theme="dark"] .navbar-cta:hover {
+  background-color: #254633;
 }
 
 /* =================================

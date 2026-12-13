@@ -12,6 +12,18 @@ const navItems = [
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
+  const [isDarkMode, setIsDarkMode] = useState(() => {
+    const savedTheme = localStorage.getItem("portfolio-theme");
+    return savedTheme
+      ? savedTheme === "dark"
+      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+  });
+
+  useEffect(() => {
+    const theme = isDarkMode ? "dark" : "light";
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("portfolio-theme", theme);
+  }, [isDarkMode]);
 
   useEffect(() => {
     const sections = [
@@ -107,6 +119,19 @@ function Navbar() {
           >
             Let's Talk
           </a>
+
+          <button
+            className="theme-toggle"
+            type="button"
+            aria-label={`Switch to ${isDarkMode ? "light" : "dark"} mode`}
+            aria-pressed={isDarkMode}
+            onClick={() => setIsDarkMode((current) => !current)}
+          >
+            <span aria-hidden="true">{isDarkMode ? "☀" : "☾"}</span>
+            <span className="theme-toggle-label">
+              {isDarkMode ? "Light mode" : "Dark mode"}
+            </span>
+          </button>
         </div>
       </nav>
     </header>
