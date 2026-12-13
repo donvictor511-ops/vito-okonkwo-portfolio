@@ -37,7 +37,7 @@ function Portfolio() {
             <div className="project-details">
               <div className="project-title-row">
                 <h3>SkillBridge</h3>
-                <span className="project-status">In Development</span>
+                <span className="project-status completed">Live</span>
               </div>
 
               <p>
@@ -51,6 +51,18 @@ function Portfolio() {
                 <span>Node.js</span>
                 <span>PostgreSQL</span>
                 <span>Prisma</span>
+              </div>
+
+              <div className="project-actions">
+                <a
+                  href="https://skillbridge-three-omega.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  View Live Project
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </article>
