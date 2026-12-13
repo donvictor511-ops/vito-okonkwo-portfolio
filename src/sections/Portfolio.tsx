@@ -63,6 +63,15 @@ function Portfolio() {
                   View Live Project
                   <span aria-hidden="true">↗</span>
                 </a>
+                <a
+                  href="https://github.com/donvictor511-ops/skillbridge"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link project-source-link"
+                >
+                  View Source
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </article>
