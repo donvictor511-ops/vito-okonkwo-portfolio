@@ -1,8 +1,49 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "../styles/Navbar.css";
+
+const navItems = [
+  { id: "home", label: "Home", href: "#home" },
+  { id: "about", label: "About", href: "#about" },
+  { id: "services", label: "Services", href: "#services" },
+  { id: "portfolio", label: "Portfolio", href: "#portfolio" },
+  { id: "process", label: "Process", href: "#process" },
+];
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
+
+  useEffect(() => {
+    const sections = [
+      ...navItems.map((item) => item.id),
+      "contact",
+    ]
+      .map((id) => document.getElementById(id))
+      .filter((section): section is HTMLElement => Boolean(section));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleSection = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort(
+            (a, b) =>
+              a.boundingClientRect.top - b.boundingClientRect.top,
+          )[0];
+
+        if (visibleSection) {
+          setActiveSection(visibleSection.target.id);
+        }
+      },
+      {
+        rootMargin: "-25% 0px -60% 0px",
+        threshold: 0,
+      },
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    return () => observer.disconnect();
+  }, []);
 
   function closeMenu() {
     setIsMenuOpen(false);
@@ -12,7 +53,11 @@ function Navbar() {
     <header className="navbar">
       <nav className="navbar-container" aria-label="Main navigation">
         {/* Brand */}
-        <a href="#" className="navbar-logo" onClick={closeMenu}>
+        <a
+          href="#home"
+          className={`navbar-logo ${activeSection === "home" ? "active" : ""}`}
+          onClick={closeMenu}
+        >
           Vc
         </a>
 
@@ -38,38 +83,28 @@ function Navbar() {
           className={`navbar-menu ${isMenuOpen ? "is-open" : ""}`}
         >
           <ul className="navbar-links">
-            <li>
-              <a href="#" onClick={closeMenu}>
-                Home
-              </a>
-            </li>
-
-            <li>
-              <a href="#about" onClick={closeMenu}>
-                About
-              </a>
-            </li>
-
-            <li>
-              <a href="#services" onClick={closeMenu}>
-                Services
-              </a>
-            </li>
-
-            <li>
-              <a href="#portfolio" onClick={closeMenu}>
-                Portfolio
-              </a>
-            </li>
-
-            <li>
-              <a href="#process" onClick={closeMenu}>
-                Process
-              </a>
-            </li>
+            {navItems.map((item) => (
+              <li key={item.id}>
+                <a
+                  href={item.href}
+                  className={activeSection === item.id ? "active" : ""}
+                  aria-current={
+                    activeSection === item.id ? "page" : undefined
+                  }
+                  onClick={closeMenu}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
           </ul>
 
-          <a href="#contact" className="navbar-cta" onClick={closeMenu}>
+          <a
+            href="#contact"
+            className={`navbar-cta ${activeSection === "contact" ? "active" : ""}`}
+            aria-current={activeSection === "contact" ? "page" : undefined}
+            onClick={closeMenu}
+          >
             Let's Talk
           </a>
         </div>

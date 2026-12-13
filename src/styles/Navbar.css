@@ -67,6 +67,26 @@
   color: var(--primary-green);
 }
 
+.navbar-links a.active,
+.navbar-logo.active {
+  color: var(--primary-green);
+}
+
+.navbar-links a.active {
+  position: relative;
+}
+
+.navbar-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 2px;
+  border-radius: 999px;
+  background-color: var(--primary-green);
+}
+
 /* CONTACT BUTTON */
 
 .navbar-cta {
@@ -88,6 +108,11 @@
 .navbar-cta:hover {
   background-color: var(--deep-green);
   transform: translateY(-2px);
+}
+
+.navbar-cta.active {
+  background-color: var(--deep-green);
+  box-shadow: 0 0 0 3px rgba(30, 143, 85, 0.16);
 }
 
 /* MOBILE MENU BUTTON */
@@ -165,6 +190,10 @@
 
   .navbar-links a {
     font-size: 14px;
+  }
+
+  .navbar-links a.active::after {
+    bottom: -5px;
   }
 
   .navbar-cta {
