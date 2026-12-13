@@ -76,6 +76,12 @@
     border-color 0.3s ease;
 }
 
+.service-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 12px);
+}
+
 .service-card:hover {
   transform: translateY(-6px);
   border-color: #c7e6d0;
@@ -180,6 +186,10 @@
 
   .service-card {
     padding: 28px;
+  }
+
+  .service-card:last-child:nth-child(odd) {
+    width: 100%;
   }
 }
 

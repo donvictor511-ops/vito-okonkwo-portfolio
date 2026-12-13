@@ -90,6 +90,21 @@ function Services() {
               REST APIs · PostgreSQL · Prisma
             </span>
           </article>
+
+          <article className="service-card">
+            <span className="service-number">05</span>
+
+            <div className="service-icon" aria-hidden="true">▣</div>
+
+            <h3>Mobile App Development</h3>
+
+            <p>
+              Building user-friendly mobile applications with clear interfaces
+              and reliable features for everyday use.
+            </p>
+
+            <span className="service-tags">Mobile apps · App interfaces</span>
+          </article>
         </div>
       </div>
     </section>
