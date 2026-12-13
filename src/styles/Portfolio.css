@@ -384,6 +384,11 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
+:root[data-theme="dark"] .project-cta-link,
+:root[data-theme="dark"] .project-cta-link:hover {
+  color: #123d27;
+}
+
 .project-cta-link span {
   font-size: 17px;
 }
