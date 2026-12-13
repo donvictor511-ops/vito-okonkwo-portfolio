@@ -7,6 +7,10 @@
   background-color: var(--white);
 }
 
+:root[data-theme="dark"] .portfolio {
+  background-color: var(--surface);
+}
+
 .portfolio-container {
   max-width: 1200px;
   margin: 0 auto;
