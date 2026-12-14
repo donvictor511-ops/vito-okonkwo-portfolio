@@ -156,17 +156,6 @@ function Portfolio() {
                 <span>REST API</span>
               </div>
 
-              <div className="project-actions">
-                <a
-                  href="https://shop-ease-frontend.up.railway.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                >
-                  View Progress
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
             </div>
           </article>
 
