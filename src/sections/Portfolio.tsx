@@ -5,7 +5,7 @@ function Portfolio() {
     <section className="portfolio" id="portfolio">
       <div className="portfolio-container">
         {/* Section heading */}
-        <div className="portfolio-heading">
+        <div className="portfolio-heading" data-reveal="fade">
           <span className="portfolio-label">MY WORK</span>
 
           <h2>
@@ -22,7 +22,7 @@ function Portfolio() {
         {/* Project cards */}
         <div className="portfolio-grid">
           {/* SkillBridge */}
-          <article className="project-card">
+          <article className="project-card" data-reveal="zoom" data-reveal-delay="1">
             <div className="project-preview screenshot-preview">
               <img
                 src="/images/skillbridge.png"
@@ -78,7 +78,7 @@ function Portfolio() {
           </article>
 
           {/* MediCare */}
-          <article className="project-card">
+          <article className="project-card" data-reveal="zoom" data-reveal-delay="2">
             <div className="project-preview screenshot-preview">
               <img
                 src="/images/medicare.png"
@@ -124,7 +124,7 @@ function Portfolio() {
           </article>
 
           {/* ShopEase */}
-          <article className="project-card">
+          <article className="project-card" data-reveal="zoom" data-reveal-delay="3">
             <div className="project-preview screenshot-preview">
               <img
                 src="/images/shopease.png"
@@ -160,7 +160,7 @@ function Portfolio() {
           </article>
 
           {/* Let's Build Something Together */}
-          <article className="project-cta-card">
+          <article className="project-cta-card" data-reveal="slide-right">
             <div className="project-cta-content">
               <div className="project-cta-icon">
                 <span>✳</span>

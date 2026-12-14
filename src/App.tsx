@@ -8,6 +8,7 @@ import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import useScrollReveal from "./hooks/useScrollReveal";
+import "./styles/Animations.css";
 
 function App() {
   // Activate scroll reveal animations

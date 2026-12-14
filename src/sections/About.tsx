@@ -30,7 +30,7 @@ function About() {
     <section className="about" id="about">
       <div className="about-container">
         {/* Section introduction */}
-        <div className="about-heading">
+        <div className="about-heading" data-reveal="fade">
           <span className="about-label">GET TO KNOW ME</span>
 
           <h2>
@@ -41,7 +41,7 @@ function About() {
 
         {/* About content */}
         <div className="about-content">
-          <div className="about-text">
+          <div className="about-text" data-reveal="slide-left">
             <h3>
               I’m Vito, a software developer who enjoys making technology
               useful, clear, and easy to work with.
@@ -67,6 +67,7 @@ function About() {
 
         <section
           className="testimonial-slider"
+          data-reveal="zoom"
           aria-label="Client testimonials"
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}

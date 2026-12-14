@@ -4,7 +4,7 @@ function Contact() {
   return (
     <section className="contact" id="contact">
       <div className="contact-container">
-        <div className="contact-content">
+        <div className="contact-content" data-reveal="slide-left">
           <span className="contact-label">GET IN TOUCH</span>
 
           <h2>
@@ -41,7 +41,7 @@ function Contact() {
           </div>
         </div>
 
-        <div className="contact-side">
+        <div className="contact-side" data-reveal="slide-right">
           <div className="contact-side-icon">
             <span>✉</span>
           </div>

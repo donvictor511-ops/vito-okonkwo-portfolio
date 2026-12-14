@@ -5,7 +5,7 @@ function Services() {
     <section className="services" id="services">
       <div className="services-container">
         {/* Section heading */}
-        <div className="services-heading">
+        <div className="services-heading" data-reveal="fade">
           <span className="services-label">WHAT I DO</span>
 
           <h2>
@@ -21,7 +21,7 @@ function Services() {
 
         {/* Service cards */}
         <div className="services-grid">
-          <article className="service-card">
+          <article className="service-card" data-reveal="zoom" data-reveal-delay="1">
             <span className="service-number">01</span>
 
             <div className="service-icon">{"</>"}</div>
@@ -36,7 +36,7 @@ function Services() {
             <span className="service-tags">React · TypeScript · CSS</span>
           </article>
 
-          <article className="service-card">
+          <article className="service-card" data-reveal="zoom" data-reveal-delay="2">
             <span className="service-number">02</span>
 
             <div className="service-icon">{"{ }"}</div>
@@ -55,7 +55,7 @@ function Services() {
             </span>
           </article>
 
-          <article className="service-card">
+          <article className="service-card" data-reveal="zoom" data-reveal-delay="3">
             <span className="service-number">03</span>
 
             <div className="service-icon">↔</div>
@@ -74,7 +74,7 @@ function Services() {
             </span>
           </article>
 
-          <article className="service-card">
+          <article className="service-card" data-reveal="zoom" data-reveal-delay="4">
             <span className="service-number">04</span>
 
             <div className="service-icon">⌘</div>
@@ -91,7 +91,7 @@ function Services() {
             </span>
           </article>
 
-          <article className="service-card">
+          <article className="service-card" data-reveal="zoom" data-reveal-delay="1">
             <span className="service-number">05</span>
 
             <div className="service-icon" aria-hidden="true">▣</div>

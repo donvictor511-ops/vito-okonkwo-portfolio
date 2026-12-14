@@ -5,7 +5,7 @@ function Process() {
     <section className="process" id="process">
       <div className="process-container">
         {/* Section heading */}
-        <div className="process-heading">
+        <div className="process-heading" data-reveal="fade">
           <span className="process-label">HOW I WORK</span>
 
           <h2>
@@ -22,7 +22,7 @@ function Process() {
         {/* Process steps */}
         <div className="process-grid">
           {/* Step 1 */}
-          <article className="process-card">
+          <article className="process-card" data-reveal="up" data-reveal-delay="1">
             <span className="process-number">01</span>
 
             <div className="process-icon">
@@ -38,7 +38,7 @@ function Process() {
           </article>
 
           {/* Step 2 */}
-          <article className="process-card">
+          <article className="process-card" data-reveal="up" data-reveal-delay="2">
             <span className="process-number">02</span>
 
             <div className="process-icon">
@@ -54,7 +54,7 @@ function Process() {
           </article>
 
           {/* Step 3 */}
-          <article className="process-card">
+          <article className="process-card" data-reveal="up" data-reveal-delay="3">
             <span className="process-number">03</span>
 
             <div className="process-icon">
@@ -70,7 +70,7 @@ function Process() {
           </article>
 
           {/* Step 4 */}
-          <article className="process-card">
+          <article className="process-card" data-reveal="up" data-reveal-delay="4">
             <span className="process-number">04</span>
 
             <div className="process-icon">
