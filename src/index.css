@@ -112,7 +112,7 @@ body {
 }
 
 :root[data-theme="dark"] .footer {
-  background-color: #123d27;
+  background-color: #0b2b1a;
 }
 
 :root[data-theme="dark"] .navbar-cta:hover {
