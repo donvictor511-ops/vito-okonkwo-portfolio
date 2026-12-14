@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "../styles/Navbar.css";
 
 const navItems = [
@@ -12,11 +12,10 @@ const navItems = [
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
+  const navRef = useRef<HTMLElement>(null);
   const [isDarkMode, setIsDarkMode] = useState(() => {
     const savedTheme = localStorage.getItem("portfolio-theme");
-    return savedTheme
-      ? savedTheme === "dark"
-      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return savedTheme ? savedTheme === "dark" : true;
   });
 
   useEffect(() => {
@@ -24,6 +23,30 @@ function Navbar() {
     document.documentElement.dataset.theme = theme;
     localStorage.setItem("portfolio-theme", theme);
   }, [isDarkMode]);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+
+    function handlePointerDown(event: PointerEvent) {
+      if (!navRef.current?.contains(event.target as Node)) {
+        setIsMenuOpen(false);
+      }
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setIsMenuOpen(false);
+      }
+    }
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isMenuOpen]);
 
   useEffect(() => {
     const sections = [
@@ -63,7 +86,11 @@ function Navbar() {
 
   return (
     <header className="navbar">
-      <nav className="navbar-container" aria-label="Main navigation">
+      <nav
+        ref={navRef}
+        className="navbar-container"
+        aria-label="Main navigation"
+      >
         {/* Brand */}
         <a
           href="#home"

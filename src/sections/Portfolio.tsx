@@ -29,6 +29,7 @@ function Portfolio() {
                 alt="SkillBridge application interface"
                 className="project-image"
                 loading="lazy"
+                decoding="async"
               />
 
               <span className="project-category">FULL-STACK DEVELOPMENT</span>
@@ -84,6 +85,7 @@ function Portfolio() {
                 alt="MediCare healthcare application homepage"
                 className="project-image"
                 loading="lazy"
+                decoding="async"
               />
 
               <span className="project-category">HEALTHCARE APPLICATION</span>
@@ -129,6 +131,7 @@ function Portfolio() {
                 alt="ShopEase e-commerce application showing products and shopping cart"
                 className="project-image"
                 loading="lazy"
+                decoding="async"
               />
 
               <span className="project-category">E-COMMERCE APPLICATION</span>

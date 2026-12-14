@@ -78,9 +78,14 @@ function Hero() {
         <div className="hero-visual hero-intro hero-intro-delay">
           <div className="hero-image-wrapper">
             <img
-              src="/images/profile.png"
+              src="/images/profile.jpg"
               alt="Vito Okonkwo - Software Developer"
               className="hero-profile-image"
+              width="1312"
+              height="1199"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
 
             <div className="hero-image-caption">
