@@ -3,8 +3,10 @@
 ================================= */
 
 .footer {
-  padding: 50px 24px 20px;
-  background-color: var(--deep-green);
+  padding: 40px 24px 16px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(54, 161, 105, 0.28), transparent 38%),
+    linear-gradient(118deg, #0b1712 0%, #123d27 48%, #142d38 100%);
   color: var(--white);
 }
 
@@ -18,8 +20,8 @@
 .footer-top {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
-  gap: 50px;
-  padding-bottom: 35px;
+  gap: 38px;
+  padding-bottom: 26px;
 }
 
 /* BRAND */
@@ -142,13 +144,13 @@
 
 @media (max-width: 768px) {
   .footer {
-    padding: 40px 20px 18px;
+    padding: 34px 20px 14px;
   }
 
   .footer-top {
     grid-template-columns: 1fr 1fr;
-    gap: 30px 25px;
-    padding-bottom: 25px;
+    gap: 22px 24px;
+    padding-bottom: 20px;
   }
 
   .footer-brand {
@@ -160,45 +162,56 @@
 
 @media (max-width: 480px) {
   .footer {
-    padding: 32px 18px 16px;
+    padding: 26px 18px 12px;
   }
 
   .footer-top {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    padding-bottom: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 14px;
+    padding-bottom: 16px;
   }
 
   .footer-brand {
-    grid-column: auto;
+    grid-column: 1 / -1;
   }
 
   .footer-logo {
-    margin-bottom: 10px;
-    font-size: 25px;
+    margin-bottom: 6px;
+    font-size: 23px;
   }
 
   .footer-brand p {
-    line-height: 1.7;
+    max-width: 340px;
+    font-size: 12px;
+    line-height: 1.55;
   }
 
   .footer-navigation h3,
   .footer-socials h3 {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
+    font-size: 12px;
   }
 
   .footer-nav-links,
   .footer-social-links {
-    gap: 8px;
+    gap: 6px;
+  }
+
+  .footer-nav-links a,
+  .footer-social-links a {
+    font-size: 11px;
   }
 
   .footer-bottom {
     align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-    padding-top: 15px;
+    gap: 8px 14px;
+    padding-top: 12px;
     padding-right: 0;
-    padding-bottom: 70px;
+    padding-bottom: 58px;
+  }
+
+  .footer-bottom p {
+    font-size: 10px;
   }
 
   .back-to-top {
